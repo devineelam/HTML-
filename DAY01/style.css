@@ -1,0 +1,9 @@
+.card
+{
+    background-color:rgb(242, 29, 61);
+    text-align: center;
+    width:50%;
+    border-radius: 20px;
+    padding:10px;
+    margin-top: 50px;
+}
